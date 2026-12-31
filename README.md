@@ -56,10 +56,10 @@ The engx motor-driven pump example uses circuitx armature current to compute mot
 ## Reference
 
 - [API documentation](https://docs.rs/circuitx)
-- [Source](https://github.com/cmccomb/engx/tree/main/crates/circuitx)
-- [engx workspace](https://github.com/cmccomb/engx)
+- [Source](https://github.com/cmccomb/circuitx)
+- [engx umbrella](https://github.com/cmccomb/engx)
 - [Modified nodal analysis](https://www.ee.iitb.ac.in/~sequel/sequel_manual_1.pdf#page=11)
 
 ## License
 
-[MIT](https://github.com/cmccomb/engx/blob/main/crates/circuitx/LICENSE)
+[MIT](./LICENSE)
