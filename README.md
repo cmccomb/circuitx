@@ -49,6 +49,10 @@ AC model, ideal DC-only voltage sources are shorts and DC-only current
 sources are opens. A solve requires a unique solution. Successful edits
 invalidate cached DC results.
 
+## Cookbook
+
+[Loaded voltage divider](COOKBOOK.md) with a runnable example and reference results.
+
 ## Examples
 
 The engx motor-driven pump example uses circuitx armature current to compute motor torque. [Example source](https://github.com/cmccomb/engx/blob/main/examples/motor_driven_pump.rs)
